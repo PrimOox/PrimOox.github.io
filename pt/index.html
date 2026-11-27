@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diego Pereira · Cloud &amp; AI Platform Engineer · Engenheiro de Dados (AWS)</title>
+<meta name="description" content="Engenheiro de plataforma cloud e IA, trabalhando remoto do Brasil. Quatro anos de infraestrutura como código, containers e plataformas de dados entregues para mais de 15 empresas, agora com foco em retrieval, infraestrutura de LLM e conta de cloud sob controle.">
+<meta property="og:title" content="Diego Pereira · Cloud &amp; AI Platform Engineer · Engenheiro de Dados (AWS)">
+<meta property="og:description" content="Construo as plataformas na AWS onde produtos de IA rodam.">
+<meta property="og:type" content="profile">
+<link rel="alternate" hreflang="en" href="https://primoox.github.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://primoox.github.io/pt/">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232846C4'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='white' text-anchor='middle'>DP</text></svg>">
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="top wrap">
+  <a class="brand" href="/pt/">Diego Pereira</a>
+  <nav aria-label="Idioma e currículo">
+    <a href="/" hreflang="en" lang="en">English</a>
+    <a class="btn btn--small" href="../cv/Diego_Pereira_Curriculo_PT.pdf">Baixar currículo (PDF)</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="hero-role">Cloud &amp; AI Platform Engineer · Engenheiro de Dados (AWS)</p>
+      <h1>Construo as plataformas na AWS onde produtos de IA rodam.</h1>
+      <p class="hero-sub">Engenheiro de plataforma cloud e IA, trabalhando remoto do Brasil. Quatro anos de infraestrutura como código, containers e plataformas de dados entregues para mais de 15 empresas, agora com foco em retrieval, infraestrutura de LLM e conta de cloud sob controle.</p>
+      <p class="hero-actions">
+        <a class="btn" href="../cv/Diego_Pereira_Curriculo_PT.pdf">Baixar currículo (PDF)</a>
+        <a href="mailto:diego_oliveira_alves@hotmail.com">E-mail</a>
+        <a href="https://www.linkedin.com/in/primosource/" rel="me">LinkedIn</a>
+        <a href="https://github.com/PrimOox" rel="me">GitHub</a>
+      </p>
+    </div>
+    <figure class="stack" aria-label="As camadas que construo por baixo de produtos de IA">
+      <div class="layers">
+        <div class="layer layer--top" style="--i:2">
+          <span class="layer-name">IA</span>
+          <span class="layer-text">Retrieval, embeddings, contexto e custo de LLM</span>
+        </div>
+        <div class="layer" style="--i:1">
+          <span class="layer-name">Plataforma</span>
+          <span class="layer-text">Kubernetes, ECS, Terraform, Pulumi, CI/CD</span>
+        </div>
+        <div class="layer" style="--i:0">
+          <span class="layer-name">Dados</span>
+          <span class="layer-text">S3, Iceberg, Trino, Glue, DMS</span>
+        </div>
+      </div>
+      <figcaption>As camadas que construo por baixo de produtos de IA</figcaption>
+    </figure>
+  </section>
+
+  <section class="section wrap" aria-labelledby="work">
+    <div class="section-head">
+      <h2 id="work">Trabalhos em destaque</h2>
+      <p>Os nomes dos clientes ficam em sigilo; os problemas e os resultados são reais.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <header>
+          <h3>Redução de mais de 80% no custo de infraestrutura analítica</h3>
+          <p class="case-context">Clientes de consultoria com analytics rodando no MySQL RDS</p>
+        </header>
+        <div class="case-body">
+          <p>Consultas analíticas disputavam recursos com a produção em instâncias RDS caras. Movi essa carga para um lakehouse Apache Iceberg no S3: o AWS DMS replica as mudanças (CDC), o Glue converte para Iceberg, o Trino atende as consultas e Step Functions atualizam as materialized views. Métricas no CloudWatch e dashboards no Grafana acompanham latência, qualidade de dados e custo.</p>
+          <p class="case-stack">DMS, Glue, Iceberg, S3, Trino, Step Functions, Lambda, Grafana</p>
+        </div>
+      </article>
+      <article class="case">
+        <header>
+          <h3>Contexto certo para o LLM sem inflar o prompt</h3>
+          <p class="case-context">Plataforma de metadados na área de saúde</p>
+        </header>
+        <div class="case-body">
+          <p>Um assistente precisava raciocinar sobre um schema grande, com campos de muitos valores possíveis, como especialidades médicas. Indexei tabelas e colunas como embeddings no Amazon S3 Vectors e criei um pré-filtro de busca aproximada (RapidFuzz no ElastiCache/Valkey) que reduz os valores de alta cardinalidade antes de chegarem ao modelo, mantendo os prompts enxutos.</p>
+          <p class="case-stack">OpenMetadata, PostgreSQL, S3 Vectors, RapidFuzz, Valkey, Pulumi</p>
+        </div>
+      </article>
+      <article class="case">
+        <header>
+          <h3>Uma migração de 2,4 bilhões de linhas que finalmente termina</h3>
+          <p class="case-context">Pipeline MySQL para Iceberg</p>
+        </header>
+        <div class="case-body">
+          <p>Os IDs estavam espalhados num intervalo de cerca de 94 trilhões, e o particionamento por faixa de ID gerava uma quantidade enorme de iterações vazias. Troquei por busca de limites por linha, reduzindo as iterações em ordens de grandeza, com checkpoints por tabela para retomar com segurança.</p>
+          <p class="case-stack">Python, Trino, Iceberg, Docker</p>
+        </div>
+      </article>
+      <article class="case">
+        <header>
+          <h3>Um ambiente AWS feito à mão, agora em código</h3>
+          <p class="case-context">Plataforma de dados sem infraestrutura como código</p>
+        </header>
+        <div class="case-body">
+          <p>Mais de 20 recursos em produção (EC2, DMS, Glue, Lambda, Step Functions, EventBridge) tinham sido criados manualmente. Importei todos para o Pulumi sem recriar nada, e toda mudança passou a ter revisão e CI/CD.</p>
+          <p class="case-stack">Pulumi, Terraform/OpenTofu, GitHub Actions</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="experience">
+    <div class="section-head"><h2 id="experience">Experiência</h2></div>
+    <ol class="jobs">
+      <li class="job">
+        <p class="job-dates">07/2023 – Atual</p>
+        <div>
+          <h3>Engenheiro de Dados, <span class="job-company">DNX Brasil</span></h3>
+          <p class="job-intro">Consultoria AWS. Plataformas para mais de 15 clientes de transportes, jurídico, seguros e saúde.</p>
+          <ul><li>Reduzi custos de infraestrutura em mais de 80% migrando cargas analíticas do MySQL (RDS) para um lakehouse Apache Iceberg no S3, com AWS DMS (CDC), Glue e Trino.</li><li>Construí uma camada de retrieval para LLM numa plataforma de metadados (OpenMetadata + PostgreSQL): embeddings no Amazon S3 Vectors e um pré-filtro com RapidFuzz + Redis (ElastiCache/Valkey) que reduz valores de alta cardinalidade antes de chegarem ao LLM.</li><li>Coloquei mais de 20 recursos AWS já existentes (EC2, DMS, Glue, Lambda, Step Functions, EventBridge) sob gestão do Pulumi; criei módulos Terraform/OpenTofu e pipelines GitHub Actions para deploys em ECS Fargate.</li><li>Operei workloads em containers e orquestrados com EKS, ECS Fargate (ECS Exec via SSM) e Airflow em diversos projetos, além de clusters Trino em subnet privada no EC2.</li><li>Implementei observabilidade com métricas no CloudWatch via Lambda e dashboards no Grafana para performance de queries, latência de pipelines, qualidade de dados, status de workflows e custo.</li><li>Otimizei um pipeline MySQL→Iceberg de ~2,4 bilhões de linhas com IDs esparsos usando busca de limites por linha, reduzindo as iterações em ordens de grandeza.</li><li>Implementei Row Level Security multi-tenant para dashboards do Apache Superset embutidos numa aplicação Flask, com guest tokens e regras RLS dinâmicas.</li><li>Desenvolvi processamento serverless para uma plataforma de dados jurídicos: IaC com Pulumi (Python), processador Lambda gravando em 10 tabelas e mais de 20 modelos de validação Pydantic.</li></ul>
+        </div>
+      </li>
+      <li class="job">
+        <p class="job-dates">07/2022 – 06/2023</p>
+        <div>
+          <h3>Engenheiro de Dados, <span class="job-company">Mentors Tecnologia</span></h3>
+          
+          <ul><li>Desenvolvi e mantive pipelines ETL/ELT e data warehouses com Pentaho (PDI) e SQL, reduzindo erros em produção.</li><li>Dei suporte a um data lake construído com Python, dbt, Airflow e Terraform.</li><li>Automatizei CI/CD com GitHub Actions, Bitbucket Pipelines e Jenkins.</li></ul>
+        </div>
+      </li>
+      <li class="job">
+        <p class="job-dates">02/2018 – 04/2020</p>
+        <div>
+          <h3>Consultor Técnico, <span class="job-company">TecnoSpeed</span></h3>
+          
+          <ul><li>Atendi desenvolvedores parceiros na integração de APIs e componentes (OCX/BPL) e escrevi documentação técnica.</li><li>Criei ferramentas internas e demonstrações de produto em várias linguagens para vendas e onboarding de clientes.</li></ul>
+        </div>
+      </li>
+      <li class="job job--short">
+        <p class="job-dates">2016</p>
+        <div><h3>Desenvolvedor Trainee, <span class="job-company">Benner Saúde</span></h3></div>
+      </li>
+      <li class="job job--short">
+        <p class="job-dates">2013 – 2014</p>
+        <div><h3>Analista de Suporte, <span class="job-company">UOL BoaCompra</span></h3></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section wrap" aria-labelledby="skills">
+    <div class="section-head"><h2 id="skills">Competências</h2></div>
+    <dl class="skills">
+      <div><dt>IA &amp; LLM</dt><dd>Embeddings vetoriais, Amazon S3 Vectors, pré-filtragem para retrieval (RapidFuzz), Redis/Valkey, integrações com LLM em Python</dd></div>
+      <div><dt>AWS</dt><dd>EKS, ECS Fargate, EC2, Lambda, Step Functions, EventBridge, S3, Glue, DMS, Athena, Lake Formation, RDS, ElastiCache, IAM, SSM, CloudWatch</dd></div>
+      <div><dt>IaC &amp; DevOps</dt><dd>Terraform/OpenTofu, Pulumi, Docker, Kubernetes (EKS), GitHub Actions, Bitbucket Pipelines, Jenkins</dd></div>
+      <div><dt>Dados</dt><dd>Python, SQL, Apache Iceberg, Trino, dbt, Airflow, Kestra, Spark/PySpark, Polars, Pandas, SeaTunnel, Pydantic</dd></div>
+      <div><dt>Bancos de dados</dt><dd>PostgreSQL, MySQL, Redshift, DynamoDB, SQL Server, Oracle, MongoDB</dd></div>
+      <div><dt>Contato inicial</dt><dd>Snowflake, Databricks, BigQuery, Kafka, Kinesis</dd></div>
+    </dl>
+  </section>
+
+  <section class="section wrap facts">
+    <div>
+      <h2>Certificações</h2>
+      <ul><li>AWS Certified Solutions Architect – Associate <span class="muted">2025</span></li><li>AWS Certified Data Engineer – Associate <span class="muted">2024</span></li><li>AWS Certified Cloud Practitioner <span class="muted">2024</span></li></ul>
+    </div>
+    <div>
+      <h2>Formação</h2>
+      <p>Bacharelado em Sistemas de Informação<br><span class="muted">Faculdade Alvorada, Maringá, 2012 – 2016</span></p>
+    </div>
+    <div>
+      <h2>Idiomas</h2>
+      <ul><li>Português <span class="muted">nativo</span></li><li>Inglês <span class="muted">avançado</span></li><li>Espanhol <span class="muted">básico</span></li></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="contact">
+  <div class="wrap">
+    <h2>Vamos conversar</h2>
+    <p>Aberto a vagas remotas de engenharia de plataforma de IA, cloud e dados.</p>
+    <p class="contact-mail"><a href="mailto:diego_oliveira_alves@hotmail.com">diego_oliveira_alves@hotmail.com</a></p>
+    <p class="contact-links">
+      <a href="https://www.linkedin.com/in/primosource/" rel="me">LinkedIn</a>
+      <a href="https://github.com/PrimOox" rel="me">GitHub</a>
+      <a href="../cv/Diego_Pereira_Curriculo_PT.pdf">PDF</a>
+      <a href="../cv/Diego_Pereira_Curriculo_PT.docx">Versão Word</a>
+    </p>
+    <p class="muted small">Atualizado em 2026-11-27</p>
+  </div>
+</footer>
+</body>
+</html>

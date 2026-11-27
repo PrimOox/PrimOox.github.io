@@ -1,1 +1,189 @@
-Hello World
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diego Pereira · Cloud &amp; AI Platform Engineer (AWS)</title>
+<meta name="description" content="Cloud and AI platform engineer working remotely from Brazil. Four years of infrastructure as code, containers and data platforms delivered for 15+ companies, now focused on retrieval, LLM infrastructure and keeping cloud bills under control.">
+<meta property="og:title" content="Diego Pereira · Cloud &amp; AI Platform Engineer (AWS)">
+<meta property="og:description" content="I build the AWS platforms that AI products run on.">
+<meta property="og:type" content="profile">
+<link rel="alternate" hreflang="en" href="https://primoox.github.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://primoox.github.io/pt/">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232846C4'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='white' text-anchor='middle'>DP</text></svg>">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="brand" href="/">Diego Pereira</a>
+  <nav aria-label="Language and résumé">
+    <a href="/pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+    <a class="btn btn--small" href="cv/Diego_Pereira_CV_EN.pdf">Download CV (PDF)</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="hero-role">Cloud &amp; AI Platform Engineer (AWS)</p>
+      <h1>I build the AWS platforms that AI products run on.</h1>
+      <p class="hero-sub">Cloud and AI platform engineer working remotely from Brazil. Four years of infrastructure as code, containers and data platforms delivered for 15+ companies, now focused on retrieval, LLM infrastructure and keeping cloud bills under control.</p>
+      <p class="hero-actions">
+        <a class="btn" href="cv/Diego_Pereira_CV_EN.pdf">Download CV (PDF)</a>
+        <a href="mailto:diego_oliveira_alves@hotmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/primosource/" rel="me">LinkedIn</a>
+        <a href="https://github.com/PrimOox" rel="me">GitHub</a>
+      </p>
+    </div>
+    <figure class="stack" aria-label="The layers I build under AI products">
+      <div class="layers">
+        <div class="layer layer--top" style="--i:2">
+          <span class="layer-name">AI</span>
+          <span class="layer-text">Retrieval, embeddings, LLM context and cost</span>
+        </div>
+        <div class="layer" style="--i:1">
+          <span class="layer-name">Platform</span>
+          <span class="layer-text">Kubernetes, ECS, Terraform, Pulumi, CI/CD</span>
+        </div>
+        <div class="layer" style="--i:0">
+          <span class="layer-name">Data</span>
+          <span class="layer-text">S3, Iceberg, Trino, Glue, DMS</span>
+        </div>
+      </div>
+      <figcaption>The layers I build under AI products</figcaption>
+    </figure>
+  </section>
+
+  <section class="section wrap" aria-labelledby="work">
+    <div class="section-head">
+      <h2 id="work">Selected work</h2>
+      <p>Client names stay private; the problems and the results are real.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <header>
+          <h3>Cut analytics infrastructure costs by more than 80%</h3>
+          <p class="case-context">Consulting clients running analytics on MySQL RDS</p>
+        </header>
+        <div class="case-body">
+          <p>Analytical queries were competing with production on expensive RDS instances. I moved them to an Apache Iceberg lakehouse on S3: AWS DMS replicates changes (CDC), Glue converts them to Iceberg, Trino serves queries, and Step Functions refresh materialized views on a schedule. Custom CloudWatch metrics and Grafana dashboards track latency, data quality and cost.</p>
+          <p class="case-stack">DMS, Glue, Iceberg, S3, Trino, Step Functions, Lambda, Grafana</p>
+        </div>
+      </article>
+      <article class="case">
+        <header>
+          <h3>Gave an LLM the right context without flooding the prompt</h3>
+          <p class="case-context">Healthcare metadata platform</p>
+        </header>
+        <div class="case-body">
+          <p>An assistant had to reason over a large schema whose fields hold many possible values, such as medical specialties. I indexed tables and columns as vector embeddings on Amazon S3 Vectors and added a fuzzy-matching pre-filter (RapidFuzz on ElastiCache/Valkey) that narrows high-cardinality values before they reach the model, keeping prompts small and answers grounded.</p>
+          <p class="case-stack">OpenMetadata, PostgreSQL, S3 Vectors, RapidFuzz, Valkey, Pulumi</p>
+        </div>
+      </article>
+      <article class="case">
+        <header>
+          <h3>Made a 2.4-billion-row migration finish</h3>
+          <p class="case-context">MySQL to Iceberg pipeline</p>
+        </header>
+        <div class="case-body">
+          <p>IDs were spread across a range of about 94 trillion, so chunking by ID range produced a huge number of empty iterations. I replaced it with row-based boundary lookups, cutting iterations by orders of magnitude, with checkpoints per table so runs resume safely.</p>
+          <p class="case-stack">Python, Trino, Iceberg, Docker</p>
+        </div>
+      </article>
+      <article class="case">
+        <header>
+          <h3>Put a hand-built AWS environment under code</h3>
+          <p class="case-context">Data platform with no infrastructure as code</p>
+        </header>
+        <div class="case-body">
+          <p>More than 20 live resources (EC2, DMS, Glue, Lambda, Step Functions, EventBridge) had been created by hand. I imported them into Pulumi without recreating anything, so every later change goes through review and CI/CD.</p>
+          <p class="case-stack">Pulumi, Terraform/OpenTofu, GitHub Actions</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="experience">
+    <div class="section-head"><h2 id="experience">Experience</h2></div>
+    <ol class="jobs">
+      <li class="job">
+        <p class="job-dates">07/2023 – Present</p>
+        <div>
+          <h3>Data Engineer, <span class="job-company">DNX Brasil</span></h3>
+          <p class="job-intro">AWS consultancy. Platforms for 15+ clients in transportation, legal, insurance and healthcare.</p>
+          <ul><li>Cut infrastructure costs by more than 80% by migrating MySQL (RDS) analytics workloads to an Apache Iceberg lakehouse on S3, using AWS DMS (CDC), Glue and Trino.</li><li>Built an LLM retrieval layer for a metadata platform (OpenMetadata + PostgreSQL): vector embeddings on Amazon S3 Vectors plus a RapidFuzz + Redis (ElastiCache/Valkey) pre-filter that narrows high-cardinality values before they reach the LLM.</li><li>Brought 20+ live AWS resources (EC2, DMS, Glue, Lambda, Step Functions, EventBridge) under Pulumi; built Terraform/OpenTofu modules and GitHub Actions pipelines for ECS Fargate deployments.</li><li>Ran containerized and orchestrated workloads on EKS, ECS Fargate (ECS Exec via SSM) and Airflow across multiple client projects, plus private-subnet Trino clusters on EC2.</li><li>Built platform observability with Lambda-driven CloudWatch metrics and Grafana dashboards for query performance, pipeline latency, data quality, workflow status and cost.</li><li>Optimized a MySQL-to-Iceberg pipeline over ~2.4 billion rows in a sparse ID space with row-based boundary lookups, cutting iterations by orders of magnitude.</li><li>Implemented multi-tenant row-level security for embedded Apache Superset dashboards in a Flask app, using guest tokens and dynamic RLS rules.</li><li>Built serverless processing for a legal-data platform: Pulumi (Python) IaC, a Lambda processor writing to 10 tables and 20+ Pydantic validation models.</li></ul>
+        </div>
+      </li>
+      <li class="job">
+        <p class="job-dates">07/2022 – 06/2023</p>
+        <div>
+          <h3>Data Engineer, <span class="job-company">Mentors Tecnologia</span></h3>
+          
+          <ul><li>Built and maintained ETL/ELT pipelines and data warehouses with Pentaho (PDI) and SQL, reducing production errors.</li><li>Supported a data lake built with Python, dbt, Airflow and Terraform.</li><li>Automated CI/CD with GitHub Actions, Bitbucket Pipelines and Jenkins.</li></ul>
+        </div>
+      </li>
+      <li class="job">
+        <p class="job-dates">02/2018 – 04/2020</p>
+        <div>
+          <h3>Technical Consultant, <span class="job-company">TecnoSpeed</span></h3>
+          
+          <ul><li>Supported third-party developers integrating APIs and components (OCX/BPL) and wrote technical documentation.</li><li>Built internal tools and product demos in several languages for sales and customer onboarding.</li></ul>
+        </div>
+      </li>
+      <li class="job job--short">
+        <p class="job-dates">2016</p>
+        <div><h3>Trainee Developer, <span class="job-company">Benner Health</span></h3></div>
+      </li>
+      <li class="job job--short">
+        <p class="job-dates">2013 – 2014</p>
+        <div><h3>Support Analyst, <span class="job-company">UOL BoaCompra</span></h3></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section wrap" aria-labelledby="skills">
+    <div class="section-head"><h2 id="skills">Skills</h2></div>
+    <dl class="skills">
+      <div><dt>AI &amp; LLM</dt><dd>Vector embeddings, Amazon S3 Vectors, retrieval pre-filtering (RapidFuzz), Redis/Valkey, Python LLM integrations</dd></div>
+      <div><dt>AWS</dt><dd>EKS, ECS Fargate, EC2, Lambda, Step Functions, EventBridge, S3, Glue, DMS, Athena, Lake Formation, RDS, ElastiCache, IAM, SSM, CloudWatch</dd></div>
+      <div><dt>IaC &amp; DevOps</dt><dd>Terraform/OpenTofu, Pulumi, Docker, Kubernetes (EKS), GitHub Actions, Bitbucket Pipelines, Jenkins</dd></div>
+      <div><dt>Data</dt><dd>Python, SQL, Apache Iceberg, Trino, dbt, Airflow, Kestra, Spark/PySpark, Polars, Pandas, SeaTunnel, Pydantic</dd></div>
+      <div><dt>Databases</dt><dd>PostgreSQL, MySQL, Redshift, DynamoDB, SQL Server, Oracle, MongoDB</dd></div>
+      <div><dt>Exposure</dt><dd>Snowflake, Databricks, BigQuery, Kafka, Kinesis</dd></div>
+    </dl>
+  </section>
+
+  <section class="section wrap facts">
+    <div>
+      <h2>Certifications</h2>
+      <ul><li>AWS Certified Solutions Architect – Associate <span class="muted">2025</span></li><li>AWS Certified Data Engineer – Associate <span class="muted">2024</span></li><li>AWS Certified Cloud Practitioner <span class="muted">2024</span></li></ul>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <p>Bachelor's in Information Systems<br><span class="muted">Faculdade Alvorada, Maringá, 2012 – 2016</span></p>
+    </div>
+    <div>
+      <h2>Languages</h2>
+      <ul><li>Portuguese <span class="muted">native</span></li><li>English <span class="muted">advanced</span></li><li>Spanish <span class="muted">basic</span></li></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>Open to remote roles in AI platform, cloud platform and data platform engineering.</p>
+    <p class="contact-mail"><a href="mailto:diego_oliveira_alves@hotmail.com">diego_oliveira_alves@hotmail.com</a></p>
+    <p class="contact-links">
+      <a href="https://www.linkedin.com/in/primosource/" rel="me">LinkedIn</a>
+      <a href="https://github.com/PrimOox" rel="me">GitHub</a>
+      <a href="cv/Diego_Pereira_CV_EN.pdf">PDF</a>
+      <a href="cv/Diego_Pereira_CV_EN.docx">Word version</a>
+    </p>
+    <p class="muted small">Updated 2026-11-27</p>
+  </div>
+</footer>
+</body>
+</html>
